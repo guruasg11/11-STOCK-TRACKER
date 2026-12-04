@@ -1,10 +1,10 @@
 {
-  "built_at_utc": "2026-12-03T17:47:38.775577+00:00",
-  "last_trade_date": "2026-12-03",
-  "index_rows": 8589,
-  "stock_rows": 903363,
-  "symbols": 3766,
-  "history_from": "2025-10-29",
+  "built_at_utc": "2026-12-04T21:39:19.463280+00:00",
+  "last_trade_date": "2026-12-04",
+  "index_rows": 8596,
+  "stock_rows": 903907,
+  "symbols": 3767,
+  "history_from": "2025-10-30",
   "indices_not_found_in_nse_file": [
     "Nifty Hospital"
   ],
