@@ -1,9 +1,9 @@
 {
-  "built_at_utc": "2026-12-29T00:27:03.686214+00:00",
-  "last_trade_date": "2026-12-28",
-  "index_rows": 8672,
-  "stock_rows": 909763,
-  "symbols": 3807,
+  "built_at_utc": "2026-12-29T20:58:55.375312+00:00",
+  "last_trade_date": "2026-12-29",
+  "index_rows": 8708,
+  "stock_rows": 913252,
+  "symbols": 3808,
   "history_from": "2025-11-24",
   "indices_not_found_in_nse_file": [
     "Nifty Hospital"
@@ -57,8 +57,6 @@
     "Nifty Retail",
     "Nifty Capital Markets"
   ],
-  "non_trading_days_probed": [
-    "2026-12-29"
-  ],
+  "non_trading_days_probed": [],
   "corporate_action_events": 24104
 }
