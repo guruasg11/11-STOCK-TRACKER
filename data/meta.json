@@ -1,5 +1,5 @@
 {
-  "built_at_utc": "2026-12-28T23:31:56.444880+00:00",
+  "built_at_utc": "2026-12-29T00:27:03.686214+00:00",
   "last_trade_date": "2026-12-28",
   "index_rows": 8672,
   "stock_rows": 909763,
@@ -57,6 +57,8 @@
     "Nifty Retail",
     "Nifty Capital Markets"
   ],
-  "non_trading_days_probed": [],
+  "non_trading_days_probed": [
+    "2026-12-29"
+  ],
   "corporate_action_events": 24104
 }
